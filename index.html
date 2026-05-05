@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Console Challenge | Calculator</title>
+  <style>
+    body {
+      font-family: system-ui, 'Segoe UI', monospace;
+      background: #0a0f1e;
+      color: #e0e0e0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+    .card {
+      background: #151e2c;
+      padding: 2rem;
+      border-radius: 24px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      max-width: 500px;
+      border: 1px solid #2a3a55;
+    }
+    h1 {
+      margin-top: 0;
+      color: #ffb347;
+    }
+    code {
+      background: #0a0f1e;
+      padding: 0.2rem 0.4rem;
+      border-radius: 8px;
+      font-family: monospace;
+      color: #f0c674;
+    }
+    .cmd {
+      background: #0d1117;
+      padding: 1rem;
+      border-radius: 12px;
+      text-align: left;
+      font-family: monospace;
+      margin: 1rem 0;
+      overflow-x: auto;
+    }
+    button {
+      background: #2a3a55;
+      border: none;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-family: monospace;
+    }
+    button:hover {
+      background: #ffb347;
+      color: #0a0f1e;
+    }
+    hr {
+      border-color: #2a3a55;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🧮 Console Calculator</h1>
+    <p>Open browser console (<kbd>F12</kbd> or <kbd>Ctrl+Shift+I</kbd> → <strong>Console</strong> tab)</p>
+    <p>Try these functions:</p>
+    <div class="cmd">
+      ➕ <code>add(8, 3)</code> → 11 <br>
+      ➖ <code>subtract(15, 7)</code> → 8 <br>
+      ✖️ <code>multiply(6, 4)</code> → 24 <br>
+      ➗ <code>divide(20, 5)</code> → 4 <br>
+      🧮 <code>power(2, 5)</code> → 32 <br>
+      🔢 <code>modulo(17, 5)</code> → 2 <br>
+      📋 <code>calculate(10, '/', 2)</code> → 5 <br>
+      🧪 <code>advancedCalc(16, 4, '*')</code> → 64 <br>
+      📜 <code>showHistory()</code> → displays last 10 operations <br>
+      🧹 <code>clearHistory()</code> → reset operation log
+    </div>
+    <p><button onclick="console.clear(); console.log('%c Console cleared! Ready for calculator commands.', 'color: #ffb347; font-size: 14px;')">🧽 Clear Console</button></p>
+    <hr>
+    <p><small>All calculator functions are available globally in the console.</small></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
